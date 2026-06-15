@@ -1,6 +1,8 @@
 # project_sign
 
-A new Flutter project.
+Mobile sign language translation app
+
+-unfinished
 
 ## Getting Started
 
